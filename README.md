@@ -1,4 +1,4 @@
-# Nyosia · Alpha 0.1
+# Nyosia · Alpha 0.1.1
 
 **Windows x64 · Single player · Pixel art · English**
 
@@ -8,9 +8,13 @@ Take a contract in Dawn Village, step through the portal and hunt monsters with 
 
 ## Play the alpha
 
-1. Open **Releases** on this page and select **Nyosia Alpha 0.1**.
-2. Under **Assets**, download **NYOSIA-Alpha-0.1-Windows-x64.zip**. The automatically generated source archives contain the project page only.
-3. Extract the entire ZIP and run **Nyosia.exe**. Keep **Nyosia.pck** beside it. No Godot installation is needed.
+**[Download Nyosia Alpha 0.1.1 for Windows x64](https://github.com/codewavyy/Nyosia/releases/download/v0.1.1-alpha/NYOSIA-Alpha-0.1.1-Windows-x64.zip)**
+
+Extract the entire ZIP to a writable folder and run **Nyosia.exe**. Keep **Nyosia.pck** and **NyosiaUpdate.exe** beside it. No Godot installation is needed.
+
+**Coming from Alpha 0.1?** Download this build manually once. Your hunter and settings stay in the same Windows profile. Choose **Load Game** to continue.
+
+**Future updates** appear on the title screen. Select **Update to** to download and restart. You can cancel during download or keep playing offline. The updater verifies the ZIP against GitHub's SHA-256 digest, backs up your saves and settings, and keeps the previous installation in `.nyosia-update`.
 
 ## Your first hunt
 
