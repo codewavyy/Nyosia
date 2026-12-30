@@ -1,53 +1,80 @@
-# Nyosia · Alpha 0.1.1
+<h1 align="center">Nyosia</h1>
 
-**Windows x64 · Single player · Pixel art · English**
+<p align="center">A single-player action RPG about hunting monsters and living off the land.</p>
 
-Take a contract in Dawn Village, step through the portal and hunt monsters with a greatsword. Every expedition reshapes the paths through the forest or the caves. Bring your materials home to forge better gear and earn a shot at the Forest Guardian.
+<p align="center"><strong><a href="https://github.com/codewavyy/Nyosia/releases/download/v0.1.3-alpha/NYOSIA-Alpha-0.1.3-Windows-x64.zip">Download Nyosia</a></strong> &nbsp; · &nbsp; <a href="https://github.com/codewavyy/Nyosia/releases/tag/v0.1.3-alpha">Release notes</a> &nbsp; · &nbsp; <a href="https://github.com/codewavyy/Nyosia/issues">Report a bug</a><br><sub>Alpha 0.1.3 &nbsp; · &nbsp; Windows x64 &nbsp; · &nbsp; English &nbsp; · &nbsp; ZIP, 37 MB</sub></p>
 
-![A hunter at the forest portal](forest.png)
+![A pack of wargs patrols the trails around the forest portal.](forest.png)
 
-## Play the alpha
+Aldren wants two wargs dead. They travel in threes. Spend your last bit of stamina on a third swing, and you might have nothing left to dodge the next lunge.
 
-**[Download Nyosia Alpha 0.1.1 for Windows x64](https://github.com/codewavyy/Nyosia/releases/download/v0.1.1-alpha/NYOSIA-Alpha-0.1.1-Windows-x64.zip)**
+Every trip through the blue portal gives you a new layout to explore. Bring monster parts back to Dawn Village, put iron toward a better blade and save a few herbs for the next hunt.
 
-Extract the entire ZIP to a writable folder and run **Nyosia.exe**. Keep **Nyosia.pck** and **NyosiaUpdate.exe** beside it. No Godot installation is needed.
+## Getting started
 
-**Coming from Alpha 0.1?** Download this build manually once. Your hunter and settings stay in the same Windows profile. Choose **Load Game** to continue.
+1. **Extract the entire ZIP** to a folder you can write to. Keep `Nyosia.exe`, `Nyosia.pck` and `NyosiaUpdate.exe` together. No separate installation is required.
+2. **Open Nyosia.exe** and choose **New Game**. If you already have a hunter, choose **Load Game** to keep your progress.
+3. **Walk left to Aldren** and press **E**. Accept *Fangs on the Trail*, take the blue portal to **Forest 1** and hunt two wargs. Return to Aldren for your reward.
 
-**Future updates** appear on the title screen. Select **Update to** to download and restart. You can cancel during download or keep playing offline. The updater verifies the ZIP against GitHub's SHA-256 digest, backs up your saves and settings, and keeps the previous installation in `.nyosia-update`.
+## Beyond Dawn Village
 
-## Your first hunt
+| Dawn Village | Cave 1 |
+| :--- | :--- |
+| ![The hunter beside the Alchemy Table in Dawn Village](village.png) | ![A torchlit cave with iron deposits and mushrooms](cave.png) |
+| Visit Bram to forge weapons and armor. Add a rare material to improve a piece, then equip it at the chest. | Look for iron among the torchlit passages. Mushrooms grow here too, but herbs grow in the forest. |
 
-In Dawn Village, head left and speak to Aldren. Accept the one-star contract **Fangs on the Trail**. Enter the blue portal, choose **Forest 1** and hunt two wargs. Return through the portal and claim your reward from Aldren.
+| Alchemy Table | Guardian Chamber |
+| :--- | :--- |
+| ![The health potion recipe and its ingredients](alchemy.png) | ![The Forest Guardian faces the hunter in a separate chamber](guardian.png) |
+| Mix three mushrooms and three herbs to brew a health potion. Each potion restores 40 HP during an expedition. | Earn reputation to unlock five-star contracts. Take the red portal in the northwest of Forest 1 to face the Forest Guardian alone. |
 
-![Dawn Village and its shops](village.png)
+<sub>All screenshots were captured in Nyosia Alpha 0.1.3.</sub>
 
-- Chain three sword strikes or hold a charged attack. Save enough stamina to dodge.
-- Discover materials by defeating new species. Elite monsters can appear on regular expeditions.
-- Visit Bram to forge weapons and armor. Add a rare material to enhance a piece, then equip it at the chest.
-- Earn reputation to unlock contracts up to five stars.
+## Field guide
 
-## Default controls
+<details>
+<summary><strong>Controls and settings</strong></summary>
 
-| Key | Action |
-| --- | --- |
-| W A S D | Move |
-| E | Interact or use the portal |
-| J | Light attack and combo |
-| K | Charged attack |
-| Space | Dodge |
-| Esc | Close the current panel, pause or resume |
+| Action | Default key |
+| :--- | :--- |
+| Move | W A S D |
+| Interact, harvest or enter a portal | E |
+| Light attack or three-hit combo | J |
+| Charged attack | Hold K |
+| Dodge | Space |
+| Drink a health potion on an expedition | Q or LB on a controller |
+| Close a panel, pause or resume | Esc |
 
-Open **Settings** to remap keys or switch between fullscreen, borderless and windowed modes. The hunt stays paused while you adjust settings.
+Open **Settings** from the title screen or pause menu to choose **Fullscreen**, **Borderless** or **Windowed**. The hunt stays paused while you make changes.
 
-![Pause menu during an expedition](pause.png)
+To change a binding, select an action and press a key. If that key is already assigned, the two actions swap keys. Press **Esc** to cancel or choose **Reset keys** to restore the defaults.
 
-## Saving and feedback
+</details>
 
-There is one local autosave slot. **Main Menu** saves your progress and ends the current expedition. **Load Game** brings you back to Dawn Village with your contracts, discoveries, reputation, gold, materials and equipment. Starting a new game replaces your save after confirmation.
+<details>
+<summary><strong>Saving and returning home</strong></summary>
 
-This is an early Windows playtest. If you find a bug, open an **Issue** with your Windows version, the area, what you did, what you expected and what happened. Screenshots help. We would also love to know how the first hunt felt and whether you could find the return portal.
+Nyosia uses one local autosave slot. **Main Menu** saves your hunter and ends the expedition. **Load Game** returns you to Dawn Village with your contracts, reputation, discoveries, supplies and gear. **New Game** asks before replacing an existing save.
 
-## Credits
+To make a manual backup, close the game and copy the folder at `%APPDATA%\Godot\app_userdata\Nyosia`.
 
-Built with Godot 4.8. Art includes 32rogues by Seth Boyles, Tiny RPG Character Asset Pack (Soldier), Elementals Leaf Ranger and Animated Portal. Engine licenses are included with the download.
+</details>
+
+<details>
+<summary><strong>Updates and compatibility</strong></summary>
+
+On Windows, the title screen checks GitHub for updates. Choose **Update to** followed by the version number to download and restart. You can cancel during the download. The updater verifies the package and backs up your save and settings before installation.
+
+If you still play the original Alpha 0.1, download the ZIP manually once. Extract it into a new folder and choose **Load Game** under the same Windows account.
+
+This playtest is for 64-bit Windows. The game was tested in Godot on Apple Silicon, and the Windows executable was launched under Wine. Native Windows testing is pending. This download does not include a macOS app.
+
+</details>
+
+## Share your experience
+
+Did you spot the pack before it spotted you? Tell us how your first hunt went in [Issues](https://github.com/codewavyy/Nyosia/issues). For a bug report, include your game and Windows versions, the area, what you did and what happened. A screenshot helps.
+
+---
+
+<sub>Built with Godot 4.8. Art includes 32rogues by Seth Boyles, Tiny RPG Character Asset Pack (Soldier), Elementals Leaf Ranger and Animated Portal. Engine licenses are included in the download.</sub>
