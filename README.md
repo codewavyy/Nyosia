@@ -4,11 +4,39 @@
 
 <p align="center"><strong><a href="https://github.com/codewavyy/Nyosia/releases/download/v0.1.4-alpha/NYOSIA-Alpha-0.1.4-Windows-x64.zip">Download Nyosia</a></strong> &nbsp; · &nbsp; <a href="https://github.com/codewavyy/Nyosia/releases/tag/v0.1.4-alpha">Release notes</a> &nbsp; · &nbsp; <a href="https://github.com/codewavyy/Nyosia/issues">Share feedback</a><br><sub>Alpha 0.1.4 &nbsp; · &nbsp; Windows x64 &nbsp; · &nbsp; English &nbsp; · &nbsp; ZIP, 37 MB</sub></p>
 
-![A pack of wargs patrols the trails around the forest portal.](forest.png)
+![A hunter in Solar armor beside the portal, tents and campfire of Dawn Village](dawn-village.png)
+
+<p align="center"><sub>Dawn Village · Desert camp · Alpha 0.1.4</sub></p>
 
 **Nyosia** is a single-player indie 2D action RPG. Become a hunter in Dawn Village and take on contracts that lead from your first encounter with a pack of wargs to a showdown with the Forest Guardian.
 
 Gather herbs and mushrooms to brew health potions before a dangerous hunt. Defeat the Guardian for a chance at rare loot, then bring your haul to the village forge. The materials you choose can make your next greatsword hit harder or your armor protect you longer.
+
+## At the forge
+
+Bring monster parts to Bram in Dawn Village, then equip your gear at the chest. You can mix helmets, chest armor and boots from all three sets.
+
+| Sentinel | Dusk | Solar |
+| :---: | :---: | :---: |
+| ![Hunter in steel Sentinel armor](sentinel.png) | ![Hunter in violet Dusk armor](dusk.png) | ![Hunter in golden Solar armor](solar.png) |
+
+## Alert hunts
+
+Complete six different contracts at your rank to unlock an Alert. Hunt the boss through the red portal, then return to Aldren for your promotion.
+
+| Thorn King · Briar Circle | Ambersting · Amber Pit |
+| :---: | :---: |
+| ![Green circles trace the Thorn King’s charge](thorn-king.png) | ![Ambersting raises its tail in the crystal-lined pit](ambersting.png) |
+| **Iron Warden · Iron Crucible** | **Ashwing · Cinder Shrine** |
+| ![The hunter stands inside the Iron Warden’s blue shockwave](iron-warden.png) | ![Crossing lines of fire mark Ashwing’s next attack](ashwing.png) |
+
+### The Last Arrow
+
+At Hunter Rank 5, take on the Forest Guardian in a one-on-one hunt.
+
+![The Forest Guardian draws her bow as the hunter swings a greatsword](forest-guardian.png)
+
+<sub>Captured in Nyosia Alpha 0.1.4. Armor portraits are enlarged crops of gameplay screenshots.</sub>
 
 ## The road ahead
 
@@ -27,20 +55,6 @@ Returning from 0.1.3? Choose **Load Game**. Your reputation determines your rank
 1. **Extract the entire ZIP** to a folder you can write to. Keep `Nyosia.exe`, `Nyosia.pck` and `NyosiaUpdate.exe` together. No separate installation is required.
 2. **Open Nyosia.exe** and choose **New Game**. If you already have a hunter, choose **Load Game** to keep your progress.
 3. **Walk left to Aldren** and press **E**. Accept *Fangs on the Trail*, take the blue portal to **Forest 1** and hunt two wargs. Return to Aldren for your reward.
-
-## Beyond Dawn Village
-
-| Dawn Village | Cave 1 |
-| :--- | :--- |
-| ![The hunter beside the Alchemy Table in Dawn Village](village.png) | ![A torchlit cave with iron deposits and mushrooms](cave.png) |
-| Visit Bram to forge weapons and armor. Add a rare material to improve a piece, then equip it at the chest. | Look for iron among the torchlit passages. Mushrooms grow here too, but herbs grow in the forest. |
-
-| Alchemy Table | Guardian Chamber |
-| :--- | :--- |
-| ![The health potion recipe and its ingredients](alchemy.png) | ![The Forest Guardian faces the hunter in a separate chamber](guardian.png) |
-| Mix three mushrooms and three herbs to brew a health potion. Each potion restores 40 HP during an expedition. | Complete six different contracts at your rank to unlock an Alert. Defeat its boss and claim your promotion to advance to the next rank, up to HR 5. |
-
-<sub>All screenshots were captured in Nyosia Alpha 0.1.3.</sub>
 
 ## Field guide
 
