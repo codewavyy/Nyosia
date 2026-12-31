@@ -2,7 +2,7 @@
 
 <p align="center"><strong>Hunt. Craft. Survive.</strong></p>
 
-<p align="center"><strong><a href="https://github.com/codewavyy/Nyosia/releases/download/v0.1.6-alpha/Nyosia-Mac.zip">Download for Mac</a> &nbsp; · &nbsp; <a href="https://github.com/codewavyy/Nyosia/releases/download/v0.1.6-alpha/NYOSIA-Alpha-0.1.6-Windows-x64.zip">Download for Windows</a></strong><br><sub>Alpha 0.1.6 &nbsp; · &nbsp; English &nbsp; · &nbsp; <a href="https://github.com/codewavyy/Nyosia/releases/tag/v0.1.6-alpha">Release notes</a> &nbsp; · &nbsp; <a href="https://github.com/codewavyy/Nyosia/issues">Share feedback</a></sub></p>
+<p align="center"><strong><a href="https://github.com/codewavyy/Nyosia/releases/download/v0.1.7-alpha/Nyosia-Mac.zip">Download for Mac</a> &nbsp; · &nbsp; <a href="https://github.com/codewavyy/Nyosia/releases/download/v0.1.7-alpha/NYOSIA-Alpha-0.1.7-Windows-x64.zip">Download for Windows</a></strong><br><sub>Alpha 0.1.7 &nbsp; · &nbsp; English &nbsp; · &nbsp; <a href="https://github.com/codewavyy/Nyosia/releases/tag/v0.1.7-alpha">Release notes</a> &nbsp; · &nbsp; <a href="https://github.com/codewavyy/Nyosia/issues">Share feedback</a></sub></p>
 
 ![A hunter in Sentinel armor beside the blue portal in Dawn Village](camp.png)
 
@@ -25,12 +25,12 @@ Complete six different contracts out of ten to unlock an **Alert**. Defeat the t
 - **Mac** — Unzip the download, move Nyosia to Applications and open it.
 - **Windows** — Extract the entire ZIP and run **Nyosia.exe**.
 
-Already playing? Choose **Load Game** to continue.
+Already on Alpha 0.1.6? Choose **Update to 0.1.7** in the main menu. After the game restarts, choose **Load Game** to continue.
 
 <details>
 <summary>Updates and system requirements</summary>
 
-Nyosia checks for updates when you open the game. Choose **Update to** to install the latest version and restart. Your local save and settings are backed up before installation. Keep the game in a folder you can write to.
+Nyosia checks for updates when you open the game. From Alpha 0.1.7 onward, you can review the changes and choose **Update now** or **Later**. Your local save and settings are backed up before installation. Keep the game in a folder you can write to.
 
 **Mac** · If you have Alpha 0.1.5, install this download manually once. Future updates are available from the main menu. Requires Apple Silicon and macOS 13 or later. This alpha is locally signed and has not been notarized by Apple. If macOS blocks it, see [Apple’s guidance](https://support.apple.com/en-us/102445).
 
