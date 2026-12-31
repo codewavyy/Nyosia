@@ -1,14 +1,20 @@
 <h1 align="center">Nyosia</h1>
 
-<p align="center">A single-player action RPG about hunting monsters and living off the land.</p>
+<p align="center"><strong>Hunt. Craft. Survive.</strong></p>
 
-<p align="center"><strong><a href="https://github.com/codewavyy/Nyosia/releases/download/v0.1.3-alpha/NYOSIA-Alpha-0.1.3-Windows-x64.zip">Download Nyosia</a></strong> &nbsp; · &nbsp; <a href="https://github.com/codewavyy/Nyosia/releases/tag/v0.1.3-alpha">Release notes</a> &nbsp; · &nbsp; <a href="https://github.com/codewavyy/Nyosia/issues">Report a bug</a><br><sub>Alpha 0.1.3 &nbsp; · &nbsp; Windows x64 &nbsp; · &nbsp; English &nbsp; · &nbsp; ZIP, 37 MB</sub></p>
+<p align="center"><strong><a href="https://github.com/codewavyy/Nyosia/releases/download/v0.1.3-alpha/NYOSIA-Alpha-0.1.3-Windows-x64.zip">Download Nyosia</a></strong> &nbsp; · &nbsp; <a href="https://github.com/codewavyy/Nyosia/releases/tag/v0.1.3-alpha">Release notes</a> &nbsp; · &nbsp; <a href="https://github.com/codewavyy/Nyosia/issues">Share feedback</a><br><sub>Alpha 0.1.3 &nbsp; · &nbsp; Windows x64 &nbsp; · &nbsp; English &nbsp; · &nbsp; ZIP, 37 MB</sub></p>
 
 ![A pack of wargs patrols the trails around the forest portal.](forest.png)
 
-Aldren wants two wargs dead. They travel in threes. Spend your last bit of stamina on a third swing, and you might have nothing left to dodge the next lunge.
+**Nyosia** is a single-player indie 2D action RPG. Become a hunter in Dawn Village and take on contracts that lead from your first encounter with a pack of wargs to a showdown with the Forest Guardian.
 
-Every trip through the blue portal gives you a new layout to explore. Bring monster parts back to Dawn Village, put iron toward a better blade and save a few herbs for the next hunt.
+Gather herbs and mushrooms to brew health potions before a dangerous hunt. Defeat the Guardian for a chance at rare loot, then bring your haul to the village forge. The materials you choose can make your next greatsword hit harder or your armor protect you longer.
+
+## The road ahead
+
+My goal is to give you a reason to remember every piece of gear you wear. I want you to look at your blade and remember the towering monster you hunted to forge it, then carry it into a new land and take on an even greater challenge.
+
+I’m working to bring you new hunts, loot, and lands to conquer as soon as they’re ready. **What would you like to hunt or craft next?** [Share your ideas on GitHub](https://github.com/codewavyy/Nyosia/issues). I’d love to hear what you want to see in the game.
 
 ## Getting started
 
@@ -71,9 +77,9 @@ This playtest is for 64-bit Windows. The game was tested in Godot on Apple Silic
 
 </details>
 
-## Share your experience
+## Report a bug
 
-Did you spot the pack before it spotted you? Tell us how your first hunt went in [Issues](https://github.com/codewavyy/Nyosia/issues). For a bug report, include your game and Windows versions, the area, what you did and what happened. A screenshot helps.
+[Open an issue](https://github.com/codewavyy/Nyosia/issues) and include your game and Windows versions, the area, what you did and what happened. A screenshot helps.
 
 ---
 
