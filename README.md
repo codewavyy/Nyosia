@@ -2,59 +2,31 @@
 
 <p align="center"><strong>Hunt. Craft. Survive.</strong></p>
 
-<p align="center"><strong><a href="https://github.com/codewavyy/Nyosia/releases/download/v0.1.4-alpha/NYOSIA-Alpha-0.1.4-Windows-x64.zip">Download Nyosia</a></strong> &nbsp; · &nbsp; <a href="https://github.com/codewavyy/Nyosia/releases/tag/v0.1.4-alpha">Release notes</a> &nbsp; · &nbsp; <a href="https://github.com/codewavyy/Nyosia/issues">Share feedback</a><br><sub>Alpha 0.1.4 &nbsp; · &nbsp; Windows x64 &nbsp; · &nbsp; English &nbsp; · &nbsp; ZIP, 37 MB</sub></p>
+<p align="center"><strong><a href="https://github.com/codewavyy/Nyosia/releases/download/v0.1.5-alpha/Nyosia-Mac.zip">Download for Mac</a> &nbsp; · &nbsp; <a href="https://github.com/codewavyy/Nyosia/releases/download/v0.1.5-alpha/NYOSIA-Alpha-0.1.5-Windows-x64.zip">Download for Windows</a></strong><br><sub>Alpha 0.1.5 &nbsp; · &nbsp; English &nbsp; · &nbsp; <a href="https://github.com/codewavyy/Nyosia/releases/tag/v0.1.5-alpha">Release notes</a> &nbsp; · &nbsp; <a href="https://github.com/codewavyy/Nyosia/issues">Share feedback</a></sub></p>
 
-![A hunter in Solar armor beside the portal, tents and campfire of Dawn Village](dawn-village.png)
+![A hunter in Sentinel armor beside the blue portal in Dawn Village](camp.png)
 
-<p align="center"><sub>Dawn Village · Desert camp · Alpha 0.1.4</sub></p>
+**Nyosia** is a single-player indie 2D action RPG about hunting monsters and turning the spoils into your next weapon. Take a contract from Aldren, gather herbs and mushrooms to brew potions, and bring rare materials back to the forge. Your next hunt starts with what you carried home from the last one.
 
-**Nyosia** is a single-player indie 2D action RPG. Become a hunter in Dawn Village and take on contracts that lead from your first encounter with a pack of wargs to a showdown with the Forest Guardian.
+## Beyond the village
 
-Gather herbs and mushrooms to brew health potions before a dangerous hunt. Defeat the Guardian for a chance at rare loot, then bring your haul to the village forge. The materials you choose can make your next greatsword hit harder or your armor protect you longer.
+<table><tr><td width="50%"><img src="forest.png" alt="A hunter on a woodland trail near a pack of wargs"></td><td width="50%"><img src="desert.png" alt="The numbered north passage in the desert"></td></tr><tr><td align="center">Forest</td><td align="center">Desert</td></tr></table>
 
-## At the forge
+Choose the forest, caves or desert at the blue portal. Each expedition connects five rooms. Follow the numbered passages and use the minimap to find your way back. In camp, visit Bram to forge weapons and armor, then equip them at the chest.
 
-Bring monster parts to Bram in Dawn Village, then equip your gear at the chest. You can mix helmets, chest armor and boots from all three sets.
+## Earn your next rank
 
-| Sentinel | Dusk | Solar |
-| :---: | :---: | :---: |
-| ![Hunter in steel Sentinel armor](sentinel.png) | ![Hunter in violet Dusk armor](dusk.png) | ![Hunter in golden Solar armor](solar.png) |
+Complete six different contracts out of ten to unlock an **Alert**. Defeat the target and claim your reward from Aldren to advance. Every boss requires an active hunt at the right Hunter Rank. Look for the red portal in the region listed on your contract.
 
-## Alert hunts
-
-Complete six different contracts at your rank to unlock an Alert. Hunt the boss through the red portal, then return to Aldren for your promotion.
-
-| Thorn King · Briar Circle | Ambersting · Amber Pit |
-| :---: | :---: |
-| ![Green circles trace the Thorn King’s charge](thorn-king.png) | ![Ambersting raises its tail in the crystal-lined pit](ambersting.png) |
-| **Iron Warden · Iron Crucible** | **Ashwing · Cinder Shrine** |
-| ![The hunter stands inside the Iron Warden’s blue shockwave](iron-warden.png) | ![Crossing lines of fire mark Ashwing’s next attack](ashwing.png) |
-
-### The Last Arrow
-
-At Hunter Rank 5, take on the Forest Guardian in a one-on-one hunt.
-
-![The Forest Guardian draws her bow as the hunter swings a greatsword](forest-guardian.png)
-
-<sub>Captured in Nyosia Alpha 0.1.4. Armor portraits are enlarged crops of gameplay screenshots.</sub>
-
-## The road ahead
-
-My goal is to give you a reason to remember every piece of gear you wear. I want you to look at your blade and remember the towering monster you hunted to forge it, then carry it into a new land and take on an even greater challenge.
-
-I’m working to bring you new hunts, loot, and lands to conquer as soon as they’re ready. **What would you like to hunt or craft next?** [Share your ideas on GitHub](https://github.com/codewavyy/Nyosia/issues). I’d love to hear what you want to see in the game.
-
-## New in Alpha 0.1.4
-
-Explore four connected rooms in each destination and face four new Alert bosses. Back at the desert camp, mix Sentinel, Dusk and Solar pieces to change your hunter’s appearance. The greatsword now reaches 2.5 meters.
-
-Returning from 0.1.3? Choose **Load Game**. Your reputation determines your rank. The new contract checklist starts empty because the previous release did not track individual completions.
+<p align="center"><img src="briar-circle.gif" alt="A hunter dodges and counters the Thorn King with a greatsword" width="768"><br><sub>Thorn King · Briar Circle · Gameplay captured on Mac</sub></p>
 
 ## Getting started
 
-1. **Extract the entire ZIP** to a folder you can write to. Keep `Nyosia.exe`, `Nyosia.pck` and `NyosiaUpdate.exe` together. No separate installation is required.
-2. **Open Nyosia.exe** and choose **New Game**. If you already have a hunter, choose **Load Game** to keep your progress.
-3. **Walk left to Aldren** and press **E**. Accept *Fangs on the Trail*, take the blue portal to **Forest 1** and hunt two wargs. Return to Aldren for your reward.
+**Mac** · Apple Silicon, macOS 13 or later. Unzip the download, move Nyosia to Applications and open it. This alpha is locally signed and has not been notarized by Apple. If macOS blocks it, review [Apple’s guidance](https://support.apple.com/en-us/102445). For future builds, choose **Downloads** on the title screen and replace the app. Tested on an M2 Pro.
+
+**Windows** · 64-bit. Extract the entire ZIP to a writable folder and run **Nyosia.exe**. Keep all five files together. Returning players can use **Check for updates** on the title screen. Startup was tested under Wine. Native Windows testing is pending.
+
+On either platform, choose **Load Game** to resume a local save. Godot is included.
 
 ## Field guide
 
@@ -64,8 +36,8 @@ Returning from 0.1.3? Choose **Load Game**. Your reputation determines your rank
 | Action | Default key |
 | :--- | :--- |
 | Move | W A S D |
-| Interact, harvest or enter a portal | E |
-| Light attack or three-hit combo | J |
+| Interact, harvest or enter a portal | E or left-click |
+| Light attack or three-hit combo | J or left-click |
 | Charged attack | Hold K |
 | Dodge | Space |
 | Drink a health potion on an expedition | Q or LB on a controller |
@@ -82,24 +54,22 @@ To change a binding, select an action and press a key. If that key is already as
 
 Nyosia uses one local autosave slot. **Main Menu** saves your hunter and ends the expedition. **Load Game** returns you to Dawn Village with your contracts, reputation, discoveries, supplies and gear. **New Game** asks before replacing an existing save.
 
-To make a manual backup, close the game and copy the folder at `%APPDATA%\Godot\app_userdata\Nyosia`.
+To make a manual backup, close the game and copy the folder for your platform.
+
+- Mac — `~/Library/Application Support/Godot/app_userdata/Nyosia`
+- Windows — `%APPDATA%\Godot\app_userdata\Nyosia`.
 
 </details>
 
-<details>
-<summary><strong>Updates and compatibility</strong></summary>
+## The road ahead
 
-On Windows, the title screen checks GitHub for updates. Choose **Update to** followed by the version number to download and restart. You can cancel during the download. The updater verifies the package and backs up your save and settings before installation.
+My goal is to give you a reason to remember every piece of gear you wear. I want you to look at your blade and remember the towering monster you hunted to forge it, then carry it into a new land and take on an even greater challenge.
 
-If you still play the original Alpha 0.1, download the ZIP manually once. Extract it into a new folder and choose **Load Game** under the same Windows account.
-
-This playtest is for 64-bit Windows. The game was tested in Godot on Apple Silicon, and the Windows executable was launched under Wine. Native Windows testing is pending. This download does not include a macOS app.
-
-</details>
+I’m working to bring you new hunts, loot, and lands to conquer as soon as they’re ready. **What would you like to hunt or craft next?** [Share your ideas on GitHub](https://github.com/codewavyy/Nyosia/issues). I’d love to hear what you want to see in the game.
 
 ## Report a bug
 
-[Open an issue](https://github.com/codewavyy/Nyosia/issues) and include your game and Windows versions, the area, what you did and what happened. A screenshot helps.
+[Open an issue](https://github.com/codewavyy/Nyosia/issues) and include your game version, operating system, hardware, the area, what you did and what happened. A screenshot helps.
 
 ---
 
