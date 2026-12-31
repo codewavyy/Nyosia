@@ -2,7 +2,7 @@
 
 <p align="center"><strong>Hunt. Craft. Survive.</strong></p>
 
-<p align="center"><strong><a href="https://github.com/codewavyy/Nyosia/releases/download/v0.1.3-alpha/NYOSIA-Alpha-0.1.3-Windows-x64.zip">Download Nyosia</a></strong> &nbsp; · &nbsp; <a href="https://github.com/codewavyy/Nyosia/releases/tag/v0.1.3-alpha">Release notes</a> &nbsp; · &nbsp; <a href="https://github.com/codewavyy/Nyosia/issues">Share feedback</a><br><sub>Alpha 0.1.3 &nbsp; · &nbsp; Windows x64 &nbsp; · &nbsp; English &nbsp; · &nbsp; ZIP, 37 MB</sub></p>
+<p align="center"><strong><a href="https://github.com/codewavyy/Nyosia/releases/download/v0.1.4-alpha/NYOSIA-Alpha-0.1.4-Windows-x64.zip">Download Nyosia</a></strong> &nbsp; · &nbsp; <a href="https://github.com/codewavyy/Nyosia/releases/tag/v0.1.4-alpha">Release notes</a> &nbsp; · &nbsp; <a href="https://github.com/codewavyy/Nyosia/issues">Share feedback</a><br><sub>Alpha 0.1.4 &nbsp; · &nbsp; Windows x64 &nbsp; · &nbsp; English &nbsp; · &nbsp; ZIP, 37 MB</sub></p>
 
 ![A pack of wargs patrols the trails around the forest portal.](forest.png)
 
@@ -15,6 +15,12 @@ Gather herbs and mushrooms to brew health potions before a dangerous hunt. Defea
 My goal is to give you a reason to remember every piece of gear you wear. I want you to look at your blade and remember the towering monster you hunted to forge it, then carry it into a new land and take on an even greater challenge.
 
 I’m working to bring you new hunts, loot, and lands to conquer as soon as they’re ready. **What would you like to hunt or craft next?** [Share your ideas on GitHub](https://github.com/codewavyy/Nyosia/issues). I’d love to hear what you want to see in the game.
+
+## New in Alpha 0.1.4
+
+Explore four connected rooms in each destination and face four new Alert bosses. Back at the desert camp, mix Sentinel, Dusk and Solar pieces to change your hunter’s appearance. The greatsword now reaches 2.5 meters.
+
+Returning from 0.1.3? Choose **Load Game**. Your reputation determines your rank. The new contract checklist starts empty because the previous release did not track individual completions.
 
 ## Getting started
 
@@ -32,7 +38,7 @@ I’m working to bring you new hunts, loot, and lands to conquer as soon as they
 | Alchemy Table | Guardian Chamber |
 | :--- | :--- |
 | ![The health potion recipe and its ingredients](alchemy.png) | ![The Forest Guardian faces the hunter in a separate chamber](guardian.png) |
-| Mix three mushrooms and three herbs to brew a health potion. Each potion restores 40 HP during an expedition. | Earn reputation to unlock five-star contracts. Take the red portal in the northwest of Forest 1 to face the Forest Guardian alone. |
+| Mix three mushrooms and three herbs to brew a health potion. Each potion restores 40 HP during an expedition. | Complete six different contracts at your rank to unlock an Alert. Defeat its boss and claim your promotion to advance to the next rank, up to HR 5. |
 
 <sub>All screenshots were captured in Nyosia Alpha 0.1.3.</sub>
 
@@ -83,4 +89,4 @@ This playtest is for 64-bit Windows. The game was tested in Godot on Apple Silic
 
 ---
 
-<sub>Built with Godot 4.8. Art includes 32rogues by Seth Boyles, Tiny RPG Character Asset Pack (Soldier), Elementals Leaf Ranger and Animated Portal. Engine licenses are included in the download.</sub>
+<sub>Built with Godot 4.8. Art includes 32rogues by Seth Boyles, FREE Adventurer 2D Pixel Art, Elementals Leaf Ranger and Animated Portal. Engine licenses are included in the download.</sub>
