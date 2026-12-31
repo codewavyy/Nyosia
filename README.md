@@ -2,7 +2,7 @@
 
 <p align="center"><strong>Hunt. Craft. Survive.</strong></p>
 
-<p align="center"><strong><a href="https://github.com/codewavyy/Nyosia/releases/download/v0.1.5-alpha/Nyosia-Mac.zip">Download for Mac</a> &nbsp; · &nbsp; <a href="https://github.com/codewavyy/Nyosia/releases/download/v0.1.5-alpha/NYOSIA-Alpha-0.1.5-Windows-x64.zip">Download for Windows</a></strong><br><sub>Alpha 0.1.5 &nbsp; · &nbsp; English &nbsp; · &nbsp; <a href="https://github.com/codewavyy/Nyosia/releases/tag/v0.1.5-alpha">Release notes</a> &nbsp; · &nbsp; <a href="https://github.com/codewavyy/Nyosia/issues">Share feedback</a></sub></p>
+<p align="center"><strong><a href="https://github.com/codewavyy/Nyosia/releases/download/v0.1.6-alpha/Nyosia-Mac.zip">Download for Mac</a> &nbsp; · &nbsp; <a href="https://github.com/codewavyy/Nyosia/releases/download/v0.1.6-alpha/NYOSIA-Alpha-0.1.6-Windows-x64.zip">Download for Windows</a></strong><br><sub>Alpha 0.1.6 &nbsp; · &nbsp; English &nbsp; · &nbsp; <a href="https://github.com/codewavyy/Nyosia/releases/tag/v0.1.6-alpha">Release notes</a> &nbsp; · &nbsp; <a href="https://github.com/codewavyy/Nyosia/issues">Share feedback</a></sub></p>
 
 ![A hunter in Sentinel armor beside the blue portal in Dawn Village](camp.png)
 
@@ -20,13 +20,23 @@ Complete six different contracts out of ten to unlock an **Alert**. Defeat the t
 
 <p align="center"><img src="briar-circle.gif" alt="A hunter dodges and counters the Thorn King with a greatsword" width="768"><br><sub>Thorn King · Briar Circle · Gameplay captured on Mac</sub></p>
 
-## Getting started
+## Installation
 
-**Mac** · Apple Silicon, macOS 13 or later. Unzip the download, move Nyosia to Applications and open it. This alpha is locally signed and has not been notarized by Apple. If macOS blocks it, review [Apple’s guidance](https://support.apple.com/en-us/102445). For future builds, choose **Downloads** on the title screen and replace the app. Tested on an M2 Pro.
+- **Mac** — Unzip the download, move Nyosia to Applications and open it.
+- **Windows** — Extract the entire ZIP and run **Nyosia.exe**.
 
-**Windows** · 64-bit. Extract the entire ZIP to a writable folder and run **Nyosia.exe**. Keep all five files together. Returning players can use **Check for updates** on the title screen. Startup was tested under Wine. Native Windows testing is pending.
+Already playing? Choose **Load Game** to continue.
 
-On either platform, choose **Load Game** to resume a local save. Godot is included.
+<details>
+<summary>Updates and system requirements</summary>
+
+Nyosia checks for updates when you open the game. Choose **Update to** to install the latest version and restart. Your local save and settings are backed up before installation. Keep the game in a folder you can write to.
+
+**Mac** · If you have Alpha 0.1.5, install this download manually once. Future updates are available from the main menu. Requires Apple Silicon and macOS 13 or later. This alpha is locally signed and has not been notarized by Apple. If macOS blocks it, see [Apple’s guidance](https://support.apple.com/en-us/102445).
+
+**Windows** · Requires a 64-bit PC. Keep all five files together.
+
+</details>
 
 ## Field guide
 
