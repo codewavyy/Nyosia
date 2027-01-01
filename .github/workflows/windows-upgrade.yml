@@ -1,0 +1,25 @@
+name: Windows upgrade 0.1.8 to 0.1.9
+on:
+  push:
+    branches: [qa/windows-018-019]
+permissions:
+  contents: read
+jobs:
+  upgrade:
+    runs-on: windows-2022
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Test the public builds on Windows
+        shell: pwsh
+        env:
+          QA_HOST: ${{ runner.environment }}
+        run: ./qa/upgrade.ps1
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: windows-upgrade-evidence
+          path: evidence
+          retention-days: 7
