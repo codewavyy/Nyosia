@@ -35,10 +35,15 @@ $game = "$root/0.1.8/NYOSIA-Alpha-0.1.8-Windows-x64"
 $reference = "$root/0.1.9/NYOSIA-Alpha-0.1.9-Windows-x64"
 $work = "$game/.nyosia-update"
 # Hosted Windows has no physical graphics adapter. Supply software OpenGL locally.
-Get-Archive 'https://github.com/pal1000/mesa-dist-win/releases/download/26.3.3/mesa3d-26.3.3-release-msvc.7z' 'mesa.7z' '13e1eac06eae95235d9fc539479e76249aae620073db2a9f3724c25a4d92f48c'
+Get-Archive 'https://github.com/pal1000/mesa-dist-win/releases/download/24.3.4/mesa3d-24.3.4-release-mingw.7z' 'mesa.7z' 'a2cabe369c2712d20feb54b7721f7ac3eb98f8469002f5feccb6efb8548c5659'
 7z x "$root/mesa.7z" "-o$root/mesa" 'x64/*' -y | Out-Null
 if ($LASTEXITCODE) { throw 'OpenGL extraction failed' }
-Copy-Item "$root/mesa/x64/*.dll" $game
+foreach ($dll in 'opengl32.dll','libgallium_wgl.dll','libglapi.dll','pipe_swrast.dll') {
+    Copy-Item "$root/mesa/x64/$dll" $game
+}
+$env:LIBGL_ALWAYS_SOFTWARE = 'true'
+$env:LP_NUM_THREADS = '2'
+$env:MESA_LOG_FILE = "$evidence/mesa.txt"
 $env:GALLIUM_DRIVER = 'llvmpipe'
 Add-Type -AssemblyName System.Drawing
 Add-Type @'
@@ -103,8 +108,12 @@ function Load-And-Close($name) {
 try {
     $old = Start-Process "$game/Nyosia.exe" -WorkingDirectory $game -PassThru
     Wait-For '0.1.8 window' { Game-Process }
-    Start-Sleep -Seconds 14
+    Start-Sleep -Seconds 18
+    $old.Refresh()
+    Write-Host $old.MainWindowTitle
+    $old.Modules | Where-Object ModuleName -match 'opengl|gallium|swrast|glapi' | Select-Object FileName | Format-Table
     Shot '01-prompt'
+    if (Select-String -Path "$data/logs/godot.log" -Pattern 'Failed to create native OpenGL window') { throw 'Graphics initialization failed' }
     Press-Key 37 331
     Shot '02-update-now'
     Press-Key 13 28
