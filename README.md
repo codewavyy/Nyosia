@@ -2,15 +2,17 @@
 
 <p align="center"><strong>Hunt. Craft. Survive.</strong></p>
 
-<p align="center"><strong><a href="https://github.com/codewavyy/Nyosia/releases/download/v0.1.7-alpha/Nyosia-Mac.zip">Download for Mac</a> &nbsp; · &nbsp; <a href="https://github.com/codewavyy/Nyosia/releases/download/v0.1.7-alpha/NYOSIA-Alpha-0.1.7-Windows-x64.zip">Download for Windows</a></strong><br><sub>Alpha 0.1.7 &nbsp; · &nbsp; English &nbsp; · &nbsp; <a href="https://github.com/codewavyy/Nyosia/releases/tag/v0.1.7-alpha">Release notes</a> &nbsp; · &nbsp; <a href="https://github.com/codewavyy/Nyosia/issues">Share feedback</a></sub></p>
+<p align="center"><strong><a href="https://github.com/codewavyy/Nyosia/releases/download/v0.1.8-alpha/Nyosia-Mac.zip">Download for Mac</a> &nbsp; · &nbsp; <a href="https://github.com/codewavyy/Nyosia/releases/download/v0.1.8-alpha/NYOSIA-Alpha-0.1.8-Windows-x64.zip">Download for Windows</a></strong><br><sub>Alpha 0.1.8 &nbsp; · &nbsp; English &nbsp; · &nbsp; <a href="https://github.com/codewavyy/Nyosia/releases/tag/v0.1.8-alpha">Release notes</a> &nbsp; · &nbsp; <a href="https://github.com/codewavyy/Nyosia/issues">Share feedback</a></sub></p>
 
 ![A hunter in Sentinel armor beside the blue portal in Dawn Village](camp.png)
 
 **Nyosia** is a single-player indie 2D action RPG about hunting monsters and turning the spoils into your next weapon. Take a contract from Aldren, gather herbs and mushrooms to brew potions, and bring rare materials back to the forge. Your next hunt starts with what you carried home from the last one.
 
+**New in Alpha 0.1.8** · Dodge out of a greatsword swing, read a boss’s follow-up attack and see how much damage gets through its defenses. Open **Patch Notes** from the main menu to explore the history of Nyosia, even offline.
+
 ## Beyond the village
 
-<table><tr><td width="50%"><img src="forest.png" alt="A hunter on a woodland trail near a pack of wargs"></td><td width="50%"><img src="desert.png" alt="The numbered north passage in the desert"></td></tr><tr><td align="center">Forest</td><td align="center">Desert</td></tr></table>
+<table><tr><td width="50%"><img src="forest.png" alt="A hunter striking a pack of wargs on a forest trail"></td><td width="50%"><img src="desert.png" alt="The numbered north passage in the desert"></td></tr><tr><td align="center">Forest</td><td align="center">Desert</td></tr></table>
 
 Choose the forest, caves or desert at the blue portal. Each expedition connects five rooms. Follow the numbered passages and use the minimap to find your way back. In camp, visit Bram to forge weapons and armor, then equip them at the chest.
 
@@ -18,14 +20,14 @@ Choose the forest, caves or desert at the blue portal. Each expedition connects 
 
 Complete six different contracts out of ten to unlock an **Alert**. Defeat the target and claim your reward from Aldren to advance. Every boss requires an active hunt at the right Hunter Rank. Look for the red portal in the region listed on your contract.
 
-<p align="center"><img src="briar-circle.gif" alt="A hunter dodges and counters the Thorn King with a greatsword" width="768"><br><sub>Thorn King · Briar Circle · Gameplay captured on Mac</sub></p>
+<p align="center"><img src="briar-circle.gif" alt="A hunter dodges and counters the Thorn King with a greatsword" width="768"><br><sub>Thorn King · Briar Circle · Earlier gameplay captured on Mac</sub></p>
 
 ## Installation
 
 - **Mac** — Unzip the download, move Nyosia to Applications and open it.
 - **Windows** — Extract the entire ZIP and run **Nyosia.exe**.
 
-Already on Alpha 0.1.6? Choose **Update to 0.1.7** in the main menu. After the game restarts, choose **Load Game** to continue.
+Already playing Alpha 0.1.7? Choose **Update now** when Nyosia opens. If you skipped the notice, choose **Update to 0.1.8** in the main menu. After the game restarts, choose **Load Game** to continue.
 
 <details>
 <summary>Updates and system requirements</summary>
@@ -70,6 +72,10 @@ To make a manual backup, close the game and copy the folder for your platform.
 - Windows — `%APPDATA%\Godot\app_userdata\Nyosia`.
 
 </details>
+
+## How Nyosia is made
+
+I’m building Nyosia in Godot using an AI-assisted approach often called *vibe coding*. I describe how a hunt should feel, use AI to turn those ideas into playable prototypes, then test and refine the results. Your feedback helps me decide what to change next, from the timing of a dodge to the rewards for a difficult hunt.
 
 ## The road ahead
 
